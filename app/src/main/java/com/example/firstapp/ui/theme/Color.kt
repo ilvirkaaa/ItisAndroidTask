@@ -9,3 +9,9 @@ val Pink80 = Color(0xFFEFB8C8)
 val Purple40 = Color(0xFF6650a4)
 val PurpleGrey40 = Color(0xFF625b71)
 val Pink40 = Color(0xFF7D5260)
+
+// Добавлены фоны с хорошим контрастом
+val LightBg = Color(0xFFF7F7FA)
+val LightOnBg = Color(0xFF1C1B1F)
+val DarkBg = Color(0xFF121214)
+val DarkOnBg = Color(0xFFE6E1E5)
