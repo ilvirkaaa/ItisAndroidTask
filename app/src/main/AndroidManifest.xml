@@ -12,7 +12,13 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.FirstApp">
         <activity
-            android:name=".MainActivity"
+            android:name="com.example.firstapp.ui.ThirdActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.firstapp.ui.SecondActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.firstapp.ui.FirstActivity"
             android:exported="true"
             android:label="@string/app_name"
             android:theme="@style/Theme.FirstApp">
