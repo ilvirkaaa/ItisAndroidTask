@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">FirstApp</string>
+    <resources>
+        <string name="hint_email">Email</string>
+        <string name="hint_password">Пароль</string>
+        <string name="btn_login">Войти</string>
+        <string name="btn_show_hide_pwd">Показать/скрыть пароль</string>
+    </resources>
 </resources>
