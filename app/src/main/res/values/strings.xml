@@ -1,3 +1,53 @@
 <resources>
+    <!-- MainActivity -->
     <string name="app_name">FirstApp</string>
+    <string name="notification_settings_title">Уведомления</string>
+    <string name="notification_edit_title">Редактировать</string>
+    <string name="user_messages_title">Сообщения</string>
+
+    <!-- NotificationSettingsScreen -->
+    <string name="notification_settings">Настройки уведомления</string>
+    <string name="notification_title">Заголовок уведомления*</string>
+    <string name="notification_text">Текст уведомления (опционально)</string>
+    <string name="expand_long_text">Раскрывать длинный текст уведомления</string>
+    <string name="priority_label">Приоритет уведомления:</string>
+    <string name="open_main_activity">Открывать MainActivity по нажатию на уведомление</string>
+    <string name="add_reply_action">Добавить Reply action</string>
+    <string name="create_notification">Создать уведомление</string>
+    <string name="title_cannot_be_empty">Заголовок не может быть пустым</string>
+    <string name="notification_created">Уведомление создано (ID: %d)</string>
+
+    <!-- Priority levels -->
+    <string name="priority_low">Низкий</string>
+    <string name="priority_medium">Средний</string>
+    <string name="priority_high">Высокий</string>
+    <string name="priority_max">Максимальный</string>
+
+    <!-- NotificationEditScreen -->
+    <string name="edit_notification">Редактирование уведомления</string>
+    <string name="notification_id">ID уведомления</string>
+    <string name="enter_numeric_id">Введите числовой ID</string>
+    <string name="new_notification_text">Новый текст уведомления</string>
+    <string name="update_notification">Обновить текст уведомления</string>
+    <string name="clear_all_notifications">Очистить все уведомления</string>
+    <string name="fill_all_fields">Заполните все поля</string>
+    <string name="id_must_be_number">ID должен быть числом</string>
+    <string name="notification_updated">Уведомление обновлено</string>
+    <string name="notification_not_found">Уведомление с таким ID не найдено</string>
+    <string name="all_notifications_cleared">Все уведомления очищены</string>
+
+    <!-- UserMessagesScreen -->
+    <string name="user_messages">Сообщения пользователя</string>
+    <string name="new_message">Новое сообщение</string>
+    <string name="enter_message">Введите ваше сообщение...</string>
+    <string name="add_message">Добавить сообщение</string>
+    <string name="no_messages">Нет сообщений</string>
+    <string name="clear_all_messages">Очистить все сообщения</string>
+
+    <!-- NotificationHelper -->
+    <string name="channel_name">Основные уведомления</string>
+    <string name="channel_description">Уведомления из приложения FirstApp</string>
+    <string name="reply_label">Ответить</string>
+    <string name="reply_saved">Ответ сохранен: %s</string>
+    <string name="updated_notification">Обновленное уведомление</string>
 </resources>
