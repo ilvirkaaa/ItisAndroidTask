@@ -1,3 +1,17 @@
 <resources>
     <string name="app_name">FirstApp</string>
+    <string name="label_coroutine_count">Количество корутин: %1$d</string>
+    <string name="label_sequential">Последовательно</string>
+    <string name="label_parallel">Параллельно</string>
+    <string name="label_lazy_start">Отложенный запуск</string>
+    <string name="label_background_mode">Работа в бэкграунде</string>
+    <string name="btn_start">Запустить корутины</string>
+    <string name="btn_cancel">Отменить</string>
+    <string name="toast_cancelled">Отменено корутин: %1$d</string>
+    <string name="toast_error">Произошла Toast ошибка</string>
+    <string name="snackbar_error">Произошла Snackbar ошибка</string>
+    <string name="toast_reset">Настройки сброшены по умолчанию</string>
+    <string name="dispatcher_default">Dispatchers.Default</string>
+    <string name="dispatcher_io">Dispatchers.IO</string>
+    <string name="dispatcher_main">Dispatchers.Main</string>
 </resources>
