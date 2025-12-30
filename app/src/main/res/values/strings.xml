@@ -1,3 +1,36 @@
 <resources>
     <string name="app_name">FirstApp</string>
+    <string name="login_title">Login</string>
+    <string name="register_title">Register</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="email_hint">Email</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="go_to_register">Don\'t have an account? Register</string>
+    <string name="go_to_login">Already have an account? Login</string>
+    <string name="error_invalid_credentials">Invalid credentials</string>
+    <string name="error_user_exists">User already exists</string>
+    <string name="error_empty_fields">Fields cannot be empty</string>
+    <string name="error_general">An error occurred</string>
+    <string name="content_list_title">My Songs</string>
+    <string name="add_song_button">Add Song</string>
+    <string name="profile_title">Profile</string>
+    <string name="logout_button">Logout</string>
+    <string name="delete_account_button">Delete Account</string>
+    <string name="song_title_hint">Song Title</string>
+    <string name="artist_hint">Artist</string>
+    <string name="genre_hint">Genre</string>
+    <string name="save_song_button">Save</string>
+    <string name="sort_bottom_sheet_title">Sort By</string>
+    <string name="sort_title">Title</string>
+    <string name="sort_artist">Artist</string>
+    <string name="sort_genre">Genre</string>
+    <string name="username_label">Username: %s</string>
+    <string name="email_label">Email: %s</string>
+    <string name="deleted_account_title">Account Deleted</string>
+    <string name="deleted_account_message">Your account was deleted. You have 7 days to restore it.</string>
+    <string name="restore_button">Restore Account</string>
+    <string name="delete_permanently_button">Delete Permanently</string>
+    <string name="loading">Loading...</string>
 </resources>
